@@ -3,16 +3,13 @@
 **NOTE:** The roadmap are still not final, anyone can add or request a changes via [ISSUES](https://github.com/eru123/api/issues)
 
 ### Core Features
- - [ ] Database
-   - [ ] Database Object-Relational Mapping (ORM)
+ - [x] Database
+   - [x] Database Object-Relational Mapping (ORM)
    - [x] Multi-Connection Support
  - [ ] Users
    - [ ] Authentication System
    - [ ] User Access Control
    - [ ] User Management System
- - [ ] API Plugin System
-   - [ ] Plugin Access Control
-   - [ ] Middlewares
  - [ ] Request Access Control
    - [ ] Rate Limiter
    - [ ] Spam Guard
