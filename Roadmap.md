@@ -13,7 +13,6 @@
  - [ ] User Access Control
    - [ ] Access Control
    - [ ] Rate Limiter
-   - [ ] Spam Guard
  - [x] Routing
    - [x] Pipe based handler (middleware)
    - [x] Parent-Child route
