@@ -1,5 +1,3 @@
-# Roadmap
-
 **NOTE:** The roadmap are still not final, anyone can add or request a changes via [ISSUES](https://github.com/eru123/api/issues)
 
 ### Core Features
