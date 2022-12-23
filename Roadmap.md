@@ -6,13 +6,17 @@
  - [x] Database
    - [x] Database Object-Relational Mapping (ORM)
    - [x] Multi-Connection Support
- - [ ] Users
-   - [ ] Authentication System
-   - [ ] User Access Control
-   - [ ] User Management System
+ - [x] Users
+   - [x] Authentication System
+   - [x] User Access Control
+   - [x] User Management System
  - [ ] Request Access Control
    - [ ] Rate Limiter
    - [ ] Spam Guard
+ - [x] Routing
+   - [x] Pipe based handler (middleware)
+   - [x] Parent-Child route
+   - [x] URL Parameter Support
    
 ### Built-in Plugins
  - [ ] URL Shortener
