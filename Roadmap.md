@@ -11,7 +11,7 @@
    - [x] User Access Control
    - [x] User Management System
  - [ ] User Access Control
-   - [ ] Access Control
+   - [x] Access Control
    - [ ] Rate Limiter
  - [x] Routing
    - [x] Pipe based handler (middleware)
