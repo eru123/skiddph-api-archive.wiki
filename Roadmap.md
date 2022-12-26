@@ -18,12 +18,20 @@
    
 ### Built-in Plugins
  - [ ] URL Shortener
+   - [ ] Authentication
+   - [ ] Profile Management
    - [ ] Custom URL Support
    - [ ] URL Generator
    - [ ] URL Analytics
    - [ ] URL Expiration
    - [ ] URL Password Protection
    - [ ] URL Click Tracking
+ - [ ] Scammer Reporting System
+   - [ ] Authentication
+   - [ ] Profile Management
+   - [ ] Report Person
+   - [ ] Report Verification System
+   - [ ] Voting System for Scam Report Victims
  - [ ] Services and Products Licensing System
  - [ ] Dev/Student Tools
    - [ ] Encryption
