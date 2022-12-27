@@ -18,7 +18,8 @@
    
 ### Built-in Plugins
  - [ ] URL Shortener
-   - [ ] Authentication
+   - [x] Authentication
+   - [x] Email Verification
    - [ ] Profile Management
    - [ ] Custom URL Support
    - [ ] URL Generator
