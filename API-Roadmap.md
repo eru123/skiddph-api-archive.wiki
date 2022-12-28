@@ -7,7 +7,8 @@
  - [x] Users
    - [x] Authentication System
    - [x] User Access Control
-   - [x] User Management System
+   - [ ] User Management System
+   - [x] Email Verification
  - [ ] User Access Control
    - [x] Access Control
    - [ ] Rate Limiter
@@ -18,9 +19,6 @@
    
 ### Built-in Plugins
  - [ ] URL Shortener
-   - [x] Authentication
-   - [x] Email Verification
-   - [ ] Profile Management
    - [ ] Custom URL Support
    - [ ] URL Generator
    - [ ] URL Analytics
