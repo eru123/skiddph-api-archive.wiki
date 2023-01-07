@@ -93,3 +93,17 @@ Config::isSystemConfig('system'); // true
 Config::isSystemConfig('system.plugins'); // true
 Config::isSystemConfig('key'); // false
 ```
+
+### Config.clear()
+Clear all configuration
+
+```php
+Config::clear(); // array()
+```
+
+### Config.reset()
+Alias of `Config::clear()`
+
+```php
+Config::reset(); // array()
+```
