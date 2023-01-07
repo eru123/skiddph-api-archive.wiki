@@ -107,3 +107,51 @@ Alias of `Config::clear()`
 ```php
 Config::reset(); // array()
 ```
+
+# Bootstrapper
+ - Bootstrapper is a class that is used to load the environment and the configuration.
+
+```php
+use SkiddPH\Core\Bootstrapper;
+```
+
+### Bootstrapper.load(dir)
+ - This loads the env variables
+ - Looks for config.php in the directory and loads it
+ - dir is the directory where the config.php and .env file is located
+
+```php
+Bootstrapper::load(__DIR__);
+```
+
+The main usage of load is to load the environment first and if you want to change the default plugin key you can do it after calling load() method.
+
+```php
+use SkiddPH\Core\Bootstrapper;
+use SkiddPH\Plugin\Database\Database;
+
+Bootstrapper::load(__DIR__);
+Database::key('new_database_plugin_key');
+
+Bootstrapper::init();
+```
+```php
+// config.php
+return [
+    'new_database_plugin_key' => [
+        'default' => [
+            env('DEFAULT_DB_DSN'),
+            env('DEFAULT_DB_USER'),
+            env('DEFAULT_DB_PASS')
+        ]
+    ]
+];
+```
+
+### Bootstrapper.init([dir])
+ - If dir is set, it will load the .env and config.php file
+ - Initializes the plugin configuration from the config.php file
+
+```php
+Bootstrapper::init(__DIR__);
+```
